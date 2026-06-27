@@ -1,0 +1,6 @@
+CFD Goals
+1. Learn Python
+2. Learn Git
+3. Learn Numerical Methods
+
+Fifth Line
